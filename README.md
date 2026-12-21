@@ -18,8 +18,4 @@ Extensions I publish on npm under `@juanbenjumea`:
 - **[pi-vibe-acp](https://github.com/huaxel/pi-vibe-acp):** Mistral Vibe for Pi over the Agent Client Protocol — native provider and delegation tool, with live model discovery from the installed binary.
 - **Smaller extensions:** [pi-dynamic-footer](https://github.com/huaxel/pi-dynamic-footer) (status footer and quota bars), [pi-provider-usage-fetcher](https://github.com/huaxel/pi-provider-usage-fetcher), [pi-todos](https://github.com/huaxel/pi-todos), [pi-go-on](https://github.com/huaxel/pi-go-on), [pi-worksheet-loop](https://github.com/huaxel/pi-worksheet-loop), [pi-agent-runtime](https://github.com/huaxel/pi-agent-runtime).
 
-**Tenderpad** (private): a procurement-matching research prototype that separates opportunity relevance from qualification risk and keeps a human in the review loop.
-
-Some client work in tax administration can’t be shared publicly; I can discuss architecture and my contribution without exposing confidential data.
-
 [Website and CV](https://juanbenjumea.me/) · [LinkedIn](https://www.linkedin.com/in/juan-benjumea-moreno/) · [Email](mailto:mail@juanbenjumea.me)
