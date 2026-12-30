@@ -6,10 +6,10 @@ I’m a Brussels-based legal and technology professional. I turn legal and admin
 
 ## Selected work
 
-- **[qlix](https://github.com/huaxel/qlix):** Git-native inspection and editing for Qlik Sense apps, with offline checks and reviewable change plans. Published on PyPI as [`qlix`](https://pypi.org/project/qlix/). Python, YAML, Qlik Engine API.
+- **[qlix](https://github.com/huaxel/qlix):** Git-native inspection and editing for Qlik Sense apps, with offline checks and reviewable change plans. Published on PyPI as [`qlix`](https://pypi.org/project/qlix/); try it offline with `uvx qlix init demo`. Python, YAML, Qlik Engine API.
 - **[Tenderpad](https://tenderpad.juanbenjumea.me/) (demo):** matches Belgian public tenders with small companies, shows the evidence behind each match and flags where a company may not qualify. A person makes the final call. Rust, DuckDB, MCP; built for my Applied Computer Science thesis.
 - **[agentq](https://github.com/huaxel/agentq):** a capacity-aware dispatcher for coding agents. It picks a model per task from subscription quota, cost and capability, and runs it in an isolated worktree with logs and checks. Also reachable over MCP. JavaScript, SQLite.
-- **[Spanish housing, checked](https://github.com/huaxel/spanish-housing-data-analysis):** a reproducible study of Spanish house prices against built stock and household growth, 2001 to 2025. Every input is pinned, published housing claims are quoted verbatim and recomputed, and negative results stay in. Python, DuckDB, Evidence.
+- **[Spanish housing, checked](https://github.com/huaxel/spanish-housing-data-analysis):** a reproducible study of Spanish house prices against built stock and household growth, 2001 to 2025. Every input is pinned, published housing claims are quoted verbatim and recomputed, and negative results stay in. Python, DuckDB, Evidence; [live explorer](https://vivienda.juanbenjumea.me/).
 - **[JuegosMineros](https://www.juegosmineros.app/):** a public fantasy football application with around 200 players. I build and operate the full stack: live drafts, data ingestion and production monitoring. TypeScript, SvelteKit, Cloudflare Workers, D1.
 
 ## Pi tooling
