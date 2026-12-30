@@ -2,7 +2,7 @@
 
 **LL.M. fiddling with LLMs.**
 
-I’m a Brussels-based legal and technology professional. I turn legal and administrative rules into software, data workflows and AI-supported processes — currently tax automation and process modernization in the public sector. I work in English, Dutch, French, Spanish and German.
+I’m a Brussels-based legal and technology professional. I turn legal and administrative rules into software, data workflows and AI-supported processes: currently tax automation and process modernization in the public sector. I work in English, Dutch, French, Spanish and German.
 
 ## Selected work
 
